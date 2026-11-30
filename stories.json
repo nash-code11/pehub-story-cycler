@@ -1,16 +1,49 @@
 {
-  "updated": "2026-11-30T02:48:41+00:00",
+  "updated": "2026-11-30T12:35:26+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "Meet the LP: Keebeck Wealth Management",
-      "url": "https://www.privateequityinternational.com/meet-the-lp-keebeck-wealth-management/",
-      "date": "November 23, 2026",
-      "readTime": "3 min read",
-      "description": "The $2.5bn multi-family office has shied away from private equity’s mega-funds due to valuation and liquidity concerns, CEO Bruce K Lee tells PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/STONE_bruce_k_lee_1024-copy.jpg",
+      "title": "Meet the LP: Al Muhaidib Investment Office",
+      "url": "https://www.privateequityinternational.com/meet-the-lp-al-muhaidib-investment-office/",
+      "date": "November 30, 2026",
+      "readTime": "4 min read",
+      "description": "AMIO, the private investment arm of Saudi conglomerate Al Muhaidib Group, plans to launch a dedicated co-investment program next year, CIO Junaid Jafar tells PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1000x563_image_V2-1.jpg",
+      "categories": [
+        "Mid-market"
+      ]
+    },
+    {
+      "title": "Side Letter: Dead tired",
+      "url": "https://www.privateequityinternational.com/side-letter-dead-tired/",
+      "date": "November 30, 2026",
+      "readTime": "2 min read",
+      "description": "LPs appear to be losing patience with so-called 'zombie' funds.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/550x300_GettyImages-165607667-Converted.jpg",
+      "categories": [
+        "Alignment of Interest"
+      ]
+    },
+    {
+      "title": "How to pick an AI winner",
+      "url": "https://www.privateequityinternational.com/how-to-pick-an-ai-winner/",
+      "date": "November 30, 2026",
+      "readTime": "10 min read",
+      "description": "Unrealized track records will only take LPs so far when evaluating the GPs backing opportunities in artificial intelligence.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/GettyImages-2147611767.jpg",
       "categories": [
         "News & Analysis"
+      ]
+    },
+    {
+      "title": "New Hampshire identifies zombie fund amid growing ecosystem",
+      "url": "https://www.privateequityinternational.com/new-hampshire-identifies-zombie-fund-amid-growing-ecosystem/",
+      "date": "November 30, 2026",
+      "readTime": "3 min read",
+      "description": "The pension's investment consultant has suggested a tail-end secondaries sale or engaging with the GP on a liquidation timeline.",
+      "thumbnail": null,
+      "categories": [
+        "Investors"
       ]
     },
     {
@@ -187,40 +220,6 @@
       "thumbnail": null,
       "categories": [
         "News & Analysis"
-      ]
-    },
-    {
-      "title": "Side Letter: COP out",
-      "url": "https://www.privateequityinternational.com/side-letter-cop-out/",
-      "date": "November 23, 2026",
-      "readTime": "3 min read",
-      "description": "Compensation, value creation and physical risk frustration came to the fore at PEI Group's Responsible Investment Forum: Europe last week.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/550x300_gettyimages-481433242.jpg",
-      "categories": [
-        "ESG"
-      ]
-    },
-    {
-      "title": "Flexstone: LPs face more 'decision-making' in PE funds",
-      "url": "https://www.privateequityinternational.com/flexstone-lps-face-more-decision-making-in-pe-funds/",
-      "date": "November 23, 2026",
-      "readTime": "4 min read",
-      "description": "Investors are paying closer attention to a GP's use of CVs and NAV financing when considering re-ups, co-CIO and managing partner Nitin Gupta tells PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/Image-Edit_-Shoulder-Touch-Up-1000-x-563-px.png",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "Riverside Co taps longtime insider Joe Manning to run Riverside Micro-Cap Fund",
-      "url": "https://www.privateequityinternational.com/riverside-co-taps-longtime-insider-joe-manning-to-run-riverside-micro-cap-fund/",
-      "date": "November 22, 2026",
-      "readTime": "3 min read",
-      "description": "The 20-year Riverside veteran shares his vision for running the Riverside Micro-Cap Fund, which is now investing from a $1.87bn vehicle.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/Joe-Manning_Riverside_new-web-vers.jpg",
-      "categories": [
-        "Exclusive",
-        "Deals"
       ]
     }
   ]
