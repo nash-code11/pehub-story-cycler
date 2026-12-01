@@ -1,16 +1,38 @@
 {
-  "updated": "2026-12-01T03:21:03+00:00",
+  "updated": "2026-12-01T21:41:53+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "Meet the LP: Al Muhaidib Investment Office",
-      "url": "https://www.privateequityinternational.com/meet-the-lp-al-muhaidib-investment-office/",
-      "date": "November 30, 2026",
-      "readTime": "4 min read",
-      "description": "AMIO, the private investment arm of Saudi conglomerate Al Muhaidib Group, plans to launch a dedicated co-investment program next year, CIO Junaid Jafar tells PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1000x563_image_V2-1.jpg",
+      "title": "How Chubb Life is breaking from the PE pack",
+      "url": "https://www.privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack/",
+      "date": "December 1, 2026",
+      "readTime": "10 min read",
+      "description": "CIO Ben Rudd on why the insurance giant’s predilection for private equity and evergreens sets it apart from the traditionally income-oriented insurer community.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1012x434_image-2-1.jpg",
       "categories": [
-        "Mid-market"
+        "Exclusive"
+      ]
+    },
+    {
+      "title": "France’s Jolt plots dedicated Japan, South Korea funds",
+      "url": "https://www.privateequityinternational.com/frances-jolt-plots-dedicated-japan-south-korea-funds/",
+      "date": "December 1, 2026",
+      "readTime": "3 min read",
+      "description": "The growth investor aims to invest up to roughly $251m in Japan over the next five years, managing director Akira Okada tells PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1000x563_1000x563-headshots-with-vignette-1.jpg",
+      "categories": [
+        "Fundraising"
+      ]
+    },
+    {
+      "title": "Side Letter: In the trenches",
+      "url": "https://www.privateequityinternational.com/side-letter-in-the-trenches/",
+      "date": "December 1, 2026",
+      "readTime": "2 min read",
+      "description": "Improving headline fundraising figures bely an ongoing battle for LP capital.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_GettyImages-887798298-Converted.jpg",
+      "categories": [
+        "PEI Group Data"
       ]
     },
     {
@@ -22,6 +44,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/550x300_GettyImages-165607667-Converted.jpg",
       "categories": [
         "Alignment of Interest"
+      ]
+    },
+    {
+      "title": "Meet the LP: Al Muhaidib Investment Office",
+      "url": "https://www.privateequityinternational.com/meet-the-lp-al-muhaidib-investment-office/",
+      "date": "November 30, 2026",
+      "readTime": "4 min read",
+      "description": "AMIO, the private investment arm of Saudi conglomerate Al Muhaidib Group, plans to launch a dedicated co-investment program next year, CIO Junaid Jafar tells PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1000x563_image_V2-1.jpg",
+      "categories": [
+        "Mid-market"
       ]
     },
     {
@@ -185,39 +218,6 @@
       "readTime": "3 min read",
       "description": "Jake Barnett, an MD of sustainable investment strategies at a unit of the $28bn investor, says it wants to be thoughtful about the evolution of defense spending.",
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1100x619_Jake-Barnett_RI_Banner.jpg",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "Sheridan lays out deployment plans for $1.1bn flagship, $245m healthcare IT funds",
-      "url": "https://www.privateequityinternational.com/sheridan-lays-out-deployment-plans-for-1-1bn-flagship-245m-healthcare-it-funds/",
-      "date": "November 24, 2026",
-      "readTime": "5 min read",
-      "description": "Sheridan aims to make its first investment from its fourth small-cap healthcare buyouts fund by the end of 2026.",
-      "thumbnail": null,
-      "categories": [
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "Aussie GP Fortitude closes debut fund above hard-cap",
-      "url": "https://www.privateequityinternational.com/aussie-gp-fortitude-closes-debut-fund-above-hard-cap/",
-      "date": "November 24, 2026",
-      "readTime": "2 min read",
-      "description": "Fortitude’s first fund raised most of its capital from Asian institutional investors, with around 20% coming from family office and HNW channels.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/GettyImages-1909509889.jpg",
-      "categories": [
-        "Fundraising"
-      ]
-    },
-    {
-      "title": "Centre Lane eyes $1bn Fund VI for complex mid-market situations",
-      "url": "https://www.privateequityinternational.com/centre-lane-eyes-1bn-fund-vi-for-complex-mid-market-situations/",
-      "date": "November 24, 2026",
-      "readTime": "2 min read",
-      "description": "Centre Lane Partners VI is expected to close later this year or in early 2027, according to Plymouth County Retirement Association board documents.",
-      "thumbnail": null,
       "categories": [
         "News & Analysis"
       ]
