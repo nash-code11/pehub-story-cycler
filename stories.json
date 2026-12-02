@@ -1,16 +1,38 @@
 {
-  "updated": "2026-12-01T21:41:53+00:00",
+  "updated": "2026-12-02T17:06:57+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "How Chubb Life is breaking from the PE pack",
-      "url": "https://www.privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack/",
-      "date": "December 1, 2026",
+      "title": "Employee ownership starts to pay off",
+      "url": "https://www.privateequityinternational.com/employee-ownership-starts-to-pay-off/",
+      "date": "December 2, 2026",
       "readTime": "10 min read",
-      "description": "CIO Ben Rudd on why the insurance giant’s predilection for private equity and evergreens sets it apart from the traditionally income-oriented insurer community.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1012x434_image-2-1.jpg",
+      "description": "At a time of subdued performance, private equity firms are on the hunt for new ways to juice returns. Employee ownership programs are increasingly becoming one such lever.",
+      "thumbnail": null,
       "categories": [
         "Exclusive"
+      ]
+    },
+    {
+      "title": "Side Letter: Deplatformed?",
+      "url": "https://www.privateequityinternational.com/side-letter-deplatformed/",
+      "date": "December 2, 2026",
+      "readTime": "2 min read",
+      "description": "GPs seeking refuge from fundraising pressures in strategic expansions must tread carefully.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-1299466545.jpg",
+      "categories": [
+        "Fundraising"
+      ]
+    },
+    {
+      "title": "Private Take: The building blocks of a PE portfolio",
+      "url": "https://www.privateequityinternational.com/private-take-the-building-blocks-of-a-pe-portfolio/",
+      "date": "December 2, 2026",
+      "readTime": "4 min read",
+      "description": "As evergreens continue to grow in popularity, investors should think carefully about the most efficient mix of semi-liquid and drawdown funds for their unique portfolios, writes Hartley Rogers, co-CEO of Hamilton Lane.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1012x434_dec-portrait-rgb.jpg",
+      "categories": [
+        "News & Analysis"
       ]
     },
     {
@@ -33,6 +55,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_GettyImages-887798298-Converted.jpg",
       "categories": [
         "PEI Group Data"
+      ]
+    },
+    {
+      "title": "How Chubb Life is breaking from the PE pack",
+      "url": "https://www.privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack/",
+      "date": "December 1, 2026",
+      "readTime": "10 min read",
+      "description": "CIO Ben Rudd on why the insurance giant’s predilection for private equity and evergreens sets it apart from the traditionally income-oriented insurer community.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1012x434_image-2-1.jpg",
+      "categories": [
+        "Exclusive"
       ]
     },
     {
@@ -187,39 +220,6 @@
       "thumbnail": null,
       "categories": [
         "Fundraising"
-      ]
-    },
-    {
-      "title": "LPs want an edge from emerging GPs",
-      "url": "https://www.privateequityinternational.com/lps-want-an-edge-from-emerging-gps/",
-      "date": "November 24, 2026",
-      "readTime": "4 min read",
-      "description": "In today’s climate, emerging GPs must show a compelling niche, institutional-grade operations and greater flexibility to attract capital.",
-      "thumbnail": null,
-      "categories": [
-        "Fundraising"
-      ]
-    },
-    {
-      "title": "Side Letter: Conflict's a-comin'",
-      "url": "https://www.privateequityinternational.com/side-letter-conflicts-a-comin/",
-      "date": "November 24, 2026",
-      "readTime": "3 min read",
-      "description": "Why PE may soon be gripped by antitrust anxiety; AI is becoming part and parcel of LP diligence processes.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/550x300_GettyImages-1406446309-Converted-1.jpg",
-      "categories": [
-        "Regulation"
-      ]
-    },
-    {
-      "title": "United Methodist Church unit scrutinizes defense tech in PE GP search",
-      "url": "https://www.privateequityinternational.com/united-methodist-church-unit-scrutinizes-defense-tech-in-pe-gp-search/",
-      "date": "November 24, 2026",
-      "readTime": "3 min read",
-      "description": "Jake Barnett, an MD of sustainable investment strategies at a unit of the $28bn investor, says it wants to be thoughtful about the evolution of defense spending.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1100x619_Jake-Barnett_RI_Banner.jpg",
-      "categories": [
-        "News & Analysis"
       ]
     }
   ]
