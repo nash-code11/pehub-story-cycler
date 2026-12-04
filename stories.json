@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:56:59+00:00",
+  "updated": "2026-12-04T09:51:16+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -9,6 +9,28 @@
       "readTime": "3 min read",
       "description": "The environmentally focused firm decided to not accommodate wealth investors this time round, says founder Nino Tronchetti Provera.",
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1100x619_nino-tronchetti-provera-3-hq-1.jpg",
+      "categories": [
+        "News & Analysis"
+      ]
+    },
+    {
+      "title": "Side Letter: Mind the penguins",
+      "url": "https://www.privateequityinternational.com/side-letter-mind-the-penguins/",
+      "date": "December 4, 2026",
+      "readTime": "2 min read",
+      "description": "AI’s rising prevalence in venture and growth capital may require LPs to refine their due diligence processes.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1012x434_gettyimages-2267399186.jpg",
+      "categories": [
+        "News & Analysis"
+      ]
+    },
+    {
+      "title": "Off-duty: HighVista’s Whit Matthews on hockey, lobster and Jimmy Buffett",
+      "url": "https://www.privateequityinternational.com/off-duty-highvistas-whit-matthews-on-hockey-lobster-and-jimmy-buffett/",
+      "date": "December 3, 2026",
+      "readTime": "4 min read",
+      "description": "Matthews tells us about his fantasy job at an oceanside boutique B&B, his winter happy place (when not in a rink) in Park City, Utah and what matters more than ‘the size of the dog in the fight.’",
+      "thumbnail": null,
       "categories": [
         "News & Analysis"
       ]
@@ -198,28 +220,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/550x300_sideletter.jpg",
       "categories": [
         "News & Analysis"
-      ]
-    },
-    {
-      "title": "Federated Hermes sees higher PE returns from fee-paying co-invests",
-      "url": "https://www.privateequityinternational.com/federated-hermes-sees-higher-pe-returns-from-fee-paying-co-invests/",
-      "date": "November 26, 2026",
-      "readTime": "4 min read",
-      "description": "The asset manager expects to see more investors taking a deal-by-deal approach, according to private equity CIO Brooks Harrington.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1100x619_550x300-Brooks-harrington-federated-hermes.jpg",
-      "categories": [
-        "Investors"
-      ]
-    },
-    {
-      "title": "The LPs setting the pace in private equity",
-      "url": "https://www.privateequityinternational.com/the-lps-setting-the-pace-in-private-equity/",
-      "date": "November 26, 2026",
-      "readTime": "2 min read",
-      "description": "A small group of institutions including Texas TRS and New York State Common have led private equity commitment activity since 2024, PEI Group data shows.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/most-active-lps-e1795692756692.jpg",
-      "categories": [
-        "Investors"
       ]
     }
   ]
