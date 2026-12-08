@@ -1,16 +1,49 @@
 {
-  "updated": "2026-12-08T04:42:42+00:00",
+  "updated": "2026-12-08T16:04:23+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "Ambienta prioritizes institutional capital in €2.5bn fundraise",
-      "url": "https://www.privateequityinternational.com/ambienta-prioritizes-institutional-capital-in-e2-5bn-fundraise/",
-      "date": "December 3, 2026",
+      "title": "Triton's smaller fund series hits hard-cap as North American LPs return",
+      "url": "https://www.privateequityinternational.com/tritons-smaller-fund-series-hits-hard-cap-as-north-american-lps-return/",
+      "date": "December 7, 2026",
       "readTime": "3 min read",
-      "description": "The environmentally focused firm decided to not accommodate wealth investors this time round, says founder Nino Tronchetti Provera.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1100x619_nino-tronchetti-provera-3-hq-1.jpg",
+      "description": "North American LPs committed over 20% of Smaller Mid-Cap Fund III's capital, investor relations partner Kevin Albery told PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2023/08/t5_euros-arrows.jpg",
+      "categories": [
+        "Fundraising"
+      ]
+    },
+    {
+      "title": "Side Letter: In good faith",
+      "url": "https://www.privateequityinternational.com/side-letter-in-good-faith/",
+      "date": "December 8, 2026",
+      "readTime": "3 min read",
+      "description": "Regulators are focusing on investor harm, but managers can still get As for effort; why Europe is becoming more buyer friendly.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_image-23.jpg",
+      "categories": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Schroders to more than double developed APAC allocation",
+      "url": "https://www.privateequityinternational.com/schroders-to-more-than-double-developed-apac-allocation/",
+      "date": "December 8, 2026",
+      "readTime": "6 min read",
+      "description": "The asset manager has 'yet to be convinced' on the quality of Southeast Asia GPs, David Bajada, co-head of PE investments Asia, tells PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1000x600px_Private-Equity_8Dec2026-2.jpg",
       "categories": [
         "News & Analysis"
+      ]
+    },
+    {
+      "title": "GPs broaden platforms as fundraising squeeze persists",
+      "url": "https://www.privateequityinternational.com/gps-broaden-platforms-as-fundraising-squeeze-persists/",
+      "date": "December 8, 2026",
+      "readTime": "5 min read",
+      "description": "Sponsors are expanding into new strategies and better utilizing co-investments, GP-led secondaries and fund finance tools.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/02/Arrows.jpg",
+      "categories": [
+        "Managers"
       ]
     },
     {
@@ -22,17 +55,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2222873794-1.jpg",
       "categories": [
         "Performance"
-      ]
-    },
-    {
-      "title": "Triton's smaller fund series hits hard-cap as North American LPs return",
-      "url": "https://www.privateequityinternational.com/tritons-smaller-fund-series-hits-hard-cap-as-north-american-lps-return/",
-      "date": "December 7, 2026",
-      "readTime": "3 min read",
-      "description": "North American LPs committed over 20% of Smaller Mid-Cap Fund III's capital, investor relations partner Kevin Albery told PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2023/08/t5_euros-arrows.jpg",
-      "categories": [
-        "Fundraising"
       ]
     },
     {
@@ -64,6 +86,17 @@
       "readTime": "4 min read",
       "description": "Matthews tells us about his fantasy job at an oceanside boutique B&B, his winter happy place (when not in a rink) in Park City, Utah and what matters more than ‘the size of the dog in the fight.’",
       "thumbnail": null,
+      "categories": [
+        "News & Analysis"
+      ]
+    },
+    {
+      "title": "Ambienta prioritizes institutional capital in €2.5bn fundraise",
+      "url": "https://www.privateequityinternational.com/ambienta-prioritizes-institutional-capital-in-e2-5bn-fundraise/",
+      "date": "December 3, 2026",
+      "readTime": "3 min read",
+      "description": "The environmentally focused firm decided to not accommodate wealth investors this time round, says founder Nino Tronchetti Provera.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1100x619_nino-tronchetti-provera-3-hq-1.jpg",
       "categories": [
         "News & Analysis"
       ]
@@ -179,47 +212,14 @@
       ]
     },
     {
-      "title": "Investor Perspectives 2027: Seven LP opinions that matter",
-      "url": "https://www.privateequityinternational.com/lp-perspectives-2027-seven-lp-opinions-that-matter/",
-      "date": "December 1, 2026",
-      "readTime": "3 min read",
-      "description": "Key findings from our investor survey, gauging sentiment toward private equity and the changing alternatives landscape.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/Perspectives-1-Methodology.jpg",
-      "categories": [
-        "Trends & Research"
-      ]
-    },
-    {
-      "title": "LPs see room for improvement in secondaries",
-      "url": "https://www.privateequityinternational.com/lps-see-room-for-improvement-in-secondaries/",
+      "title": "Caution remains around evergreens",
+      "url": "https://www.privateequityinternational.com/caution-remains-around-evergreens/",
       "date": "December 1, 2026",
       "readTime": "4 min read",
-      "description": "While best practice is emerging in the world of continuation vehicles, some LPs still have concerns around these transactions.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/Perspectives-3-Secondaries.jpg",
-      "categories": [
-        "Investors"
-      ]
-    },
-    {
-      "title": "Investors look beyond performance",
-      "url": "https://www.privateequityinternational.com/investors-look-beyond-performance/",
-      "date": "December 1, 2026",
-      "readTime": "3 min read",
-      "description": "LPs are placing increased emphasis on scrutinizing the GP’s team during due diligence, including investment capacity and succession planning.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/Perspectives-8-Due-Diligence.jpg",
+      "description": "Liquidity mismatches continue to be LPs’ top worry about evergreen funds, but concern about valuation transparency jumps 14 percentage points.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/Perspectives-6-Semi-Liquids.jpg",
       "categories": [
         "News & Analysis"
-      ]
-    },
-    {
-      "title": "Side Letter: Dead tired",
-      "url": "https://www.privateequityinternational.com/side-letter-dead-tired/",
-      "date": "November 30, 2026",
-      "readTime": "2 min read",
-      "description": "LPs appear to be losing patience with so-called 'zombie' funds.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/550x300_GettyImages-165607667-Converted.jpg",
-      "categories": [
-        "Alignment of Interest"
       ]
     }
   ]
