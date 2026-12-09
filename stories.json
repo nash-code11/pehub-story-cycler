@@ -1,16 +1,38 @@
 {
-  "updated": "2026-12-09T01:58:02+00:00",
+  "updated": "2026-12-09T14:13:38+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "Triton's smaller fund series hits hard-cap as North American LPs return",
-      "url": "https://www.privateequityinternational.com/tritons-smaller-fund-series-hits-hard-cap-as-north-american-lps-return/",
-      "date": "December 7, 2026",
+      "title": "Florida shies away from proposed PE hike amid liquidity concerns",
+      "url": "https://www.privateequityinternational.com/florida-shies-away-from-proposed-pe-hike-amid-liquidity-concerns/",
+      "date": "December 9, 2026",
       "readTime": "3 min read",
-      "description": "North American LPs committed over 20% of Smaller Mid-Cap Fund III's capital, investor relations partner Kevin Albery told PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2023/08/t5_euros-arrows.jpg",
+      "description": "The state pension rejected a preliminary proposal from its investment consultant to almost double its private equity allocation.",
+      "thumbnail": null,
       "categories": [
-        "Fundraising"
+        "Investors"
+      ]
+    },
+    {
+      "title": "Side Letter: Love's Labor's cost",
+      "url": "https://www.privateequityinternational.com/side-letter-loves-labors-cost/",
+      "date": "December 9, 2026",
+      "readTime": "2 min read",
+      "description": "Why private equity can finally be true to itself when making new friends.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2217434058-1.jpg",
+      "categories": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Armen to help Argos more than double AUM with GP stake",
+      "url": "https://www.privateequityinternational.com/armen-to-help-argos-more-than-double-aum-with-gp-stake/",
+      "date": "December 9, 2026",
+      "readTime": "4 min read",
+      "description": "The French GP stakes investor aims to help Argos reach €5bn-€7bn in AUM within six years through new strategies and acquisitions, Armen's Dominique Gaillard and Argos's Louis Godron tell PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/PEI_OBX_Gaillard_Godron.jpg",
+      "categories": [
+        "Deals"
       ]
     },
     {
@@ -55,6 +77,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2222873794-1.jpg",
       "categories": [
         "Performance"
+      ]
+    },
+    {
+      "title": "Triton's smaller fund series hits hard-cap as North American LPs return",
+      "url": "https://www.privateequityinternational.com/tritons-smaller-fund-series-hits-hard-cap-as-north-american-lps-return/",
+      "date": "December 7, 2026",
+      "readTime": "3 min read",
+      "description": "North American LPs committed over 20% of Smaller Mid-Cap Fund III's capital, investor relations partner Kevin Albery told PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2023/08/t5_euros-arrows.jpg",
+      "categories": [
+        "Fundraising"
       ]
     },
     {
@@ -187,39 +220,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1000x563_1000x563-headshots-with-vignette-1.jpg",
       "categories": [
         "Fundraising"
-      ]
-    },
-    {
-      "title": "Side Letter: In the trenches",
-      "url": "https://www.privateequityinternational.com/side-letter-in-the-trenches/",
-      "date": "December 1, 2026",
-      "readTime": "2 min read",
-      "description": "Improving headline fundraising figures bely an ongoing battle for LP capital.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_GettyImages-887798298-Converted.jpg",
-      "categories": [
-        "PEI Group Data"
-      ]
-    },
-    {
-      "title": "How Chubb Life is breaking from the PE pack",
-      "url": "https://www.privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack/",
-      "date": "December 1, 2026",
-      "readTime": "10 min read",
-      "description": "CIO Ben Rudd on why the insurance giant’s predilection for private equity and evergreens sets it apart from the traditionally income-oriented insurer community.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1012x434_image-2-1.jpg",
-      "categories": [
-        "Exclusive"
-      ]
-    },
-    {
-      "title": "Caution remains around evergreens",
-      "url": "https://www.privateequityinternational.com/caution-remains-around-evergreens/",
-      "date": "December 1, 2026",
-      "readTime": "4 min read",
-      "description": "Liquidity mismatches continue to be LPs’ top worry about evergreen funds, but concern about valuation transparency jumps 14 percentage points.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/Perspectives-6-Semi-Liquids.jpg",
-      "categories": [
-        "News & Analysis"
       ]
     }
   ]
