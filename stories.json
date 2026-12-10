@@ -1,16 +1,71 @@
 {
-  "updated": "2026-12-10T05:08:20+00:00",
+  "updated": "2026-12-10T21:06:50+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "Florida shies away from proposed PE hike amid liquidity concerns",
-      "url": "https://www.privateequityinternational.com/florida-shies-away-from-proposed-pe-hike-amid-liquidity-concerns/",
-      "date": "December 9, 2026",
-      "readTime": "3 min read",
-      "description": "The state pension rejected a preliminary proposal from its investment consultant to almost double its private equity allocation.",
-      "thumbnail": null,
+      "title": "Two big LPs, two different routes upmarket",
+      "url": "https://www.privateequityinternational.com/two-big-lps-two-different-routes-upmarket/",
+      "date": "December 10, 2026",
+      "readTime": "6 min read",
+      "description": "BCI is consolidating into fewer, multi-sector relationships, while Morgan Stanley is targeting established mid-sized managers. Both are deliberate bets on where alignment and returns will hold up.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/T5_01_Money-tree.jpg",
       "categories": [
-        "Investors"
+        "News & Analysis"
+      ]
+    },
+    {
+      "title": "US Department of Labor sharpens language in 401(k) plan final rule",
+      "url": "https://www.privateequityinternational.com/us-department-of-labor-sharpens-language-in-401k-plan-final-rule/",
+      "date": "December 10, 2026",
+      "readTime": "5 min read",
+      "description": "The department’s final rule provides a safe harbor for plan sponsors to include private assets, addressing the sponsors’ liability risk.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2019/08/GettyImages-530478727.jpg",
+      "categories": [
+        "News & Analysis"
+      ]
+    },
+    {
+      "title": "IRR dispersion widens in more recent PE vintages",
+      "url": "https://www.privateequityinternational.com/irr-dispersion-widens-in-more-recent-pe-vintages/",
+      "date": "December 10, 2026",
+      "readTime": "2 min read",
+      "description": "The market's latest vintages show returns diverging sharply by region, according to an analysis of PEI Group data.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/Data-snapshot-IRR-dispersion-by-Metrics-Infogram-12-10-2026_02_17_PM.png",
+      "categories": [
+        "News & Analysis"
+      ]
+    },
+    {
+      "title": "Side Letter: Junk or jewel?",
+      "url": "https://www.privateequityinternational.com/side-letter-junk-or-jewel/",
+      "date": "December 10, 2026",
+      "readTime": "2 min read",
+      "description": "An influx of 'mediocre' CV opportunities is prompting buyer introspection.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2298135339.jpg",
+      "categories": [
+        "Deals"
+      ]
+    },
+    {
+      "title": "Record-low fees, LP leverage, carry and extensions: 4 fundraising themes from 2026",
+      "url": "https://www.privateequityinternational.com/record-low-fees-lp-leverage-carry-and-extensions-4-fundraising-themes-from-2026/",
+      "date": "December 10, 2026",
+      "readTime": "6 min read",
+      "description": "Legal experts from five top law firms share what they're seeing in fund documentation amid a prolonged fundraising squeeze.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/04/fundraising.jpg",
+      "categories": [
+        "Fundraising"
+      ]
+    },
+    {
+      "title": "Meet the LP: Cercano Management",
+      "url": "https://www.privateequityinternational.com/meet-the-lp-cercano-management/",
+      "date": "December 10, 2026",
+      "readTime": "3 min read",
+      "description": "The family office once tied to a Microsoft co-founder expects to stay rooted in smaller private equity funds, co-chief investment officer Trish Halper tells PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/Trish-Halper-co-CIO-at-multi-family-office-Cercano-Management.jpg",
+      "categories": [
+        "News & Analysis"
       ]
     },
     {
@@ -33,6 +88,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/PEI_OBX_Gaillard_Godron.jpg",
       "categories": [
         "Deals"
+      ]
+    },
+    {
+      "title": "Florida shies away from proposed PE hike amid liquidity concerns",
+      "url": "https://www.privateequityinternational.com/florida-shies-away-from-proposed-pe-hike-amid-liquidity-concerns/",
+      "date": "December 9, 2026",
+      "readTime": "3 min read",
+      "description": "The state pension rejected a preliminary proposal from its investment consultant to almost double its private equity allocation.",
+      "thumbnail": null,
+      "categories": [
+        "Investors"
       ]
     },
     {
@@ -151,73 +217,7 @@
       "date": "December 3, 2026",
       "readTime": "2 min read",
       "description": "Including the GP commitment, Fund III is about 78% larger than its predecessor.",
-      "thumbnail": null,
-      "categories": [
-        "Fundraising"
-      ]
-    },
-    {
-      "title": "Side Letter: The big three",
-      "url": "https://www.privateequityinternational.com/side-letter-the-big-three/",
-      "date": "December 3, 2026",
-      "readTime": "3 min read",
-      "description": "Highlights from day one of PEI Group’s annual Women in Private Markets Summit.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_stage.jpg",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "Denver more than doubles PE target at expense of real estate, public equities",
-      "url": "https://www.privateequityinternational.com/denver-more-than-doubles-pe-target-at-expense-of-real-estate-public-equities/",
-      "date": "December 3, 2026",
-      "readTime": "2 min read",
-      "description": "The pension currently has a 7% actual allocation to private equity against a 9% target.",
-      "thumbnail": null,
-      "categories": [
-        "Investment Allocations"
-      ]
-    },
-    {
-      "title": "Side Letter: Deplatformed?",
-      "url": "https://www.privateequityinternational.com/side-letter-deplatformed/",
-      "date": "December 2, 2026",
-      "readTime": "2 min read",
-      "description": "GPs seeking refuge from fundraising pressures in strategic expansions must tread carefully.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-1299466545.jpg",
-      "categories": [
-        "Fundraising"
-      ]
-    },
-    {
-      "title": "Private Take: The building blocks of a PE portfolio",
-      "url": "https://www.privateequityinternational.com/private-take-the-building-blocks-of-a-pe-portfolio/",
-      "date": "December 2, 2026",
-      "readTime": "4 min read",
-      "description": "As evergreens continue to grow in popularity, investors should think carefully about the most efficient mix of semi-liquid and drawdown funds for their unique portfolios, writes Hartley Rogers, co-CEO of Hamilton Lane.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/1012x434_dec-portrait-rgb.jpg",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "Employee ownership starts to pay off",
-      "url": "https://www.privateequityinternational.com/employee-ownership-starts-to-pay-off/",
-      "date": "December 2, 2026",
-      "readTime": "10 min read",
-      "description": "At a time of subdued performance, private equity firms are on the hunt for new ways to juice returns. Employee ownership programs are increasingly becoming one such lever.",
-      "thumbnail": null,
-      "categories": [
-        "Exclusive"
-      ]
-    },
-    {
-      "title": "France’s Jolt plots dedicated Japan, South Korea funds",
-      "url": "https://www.privateequityinternational.com/frances-jolt-plots-dedicated-japan-south-korea-funds/",
-      "date": "December 1, 2026",
-      "readTime": "3 min read",
-      "description": "The growth investor aims to invest up to roughly $251m in Japan over the next five years, managing director Akira Okada tells PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1000x563_1000x563-headshots-with-vignette-1.jpg",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2298135339.jpg",
       "categories": [
         "Fundraising"
       ]
