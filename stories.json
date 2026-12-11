@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:06:50+00:00",
+  "updated": "2026-12-11T10:58:50+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -9,6 +9,28 @@
       "readTime": "6 min read",
       "description": "BCI is consolidating into fewer, multi-sector relationships, while Morgan Stanley is targeting established mid-sized managers. Both are deliberate bets on where alignment and returns will hold up.",
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/T5_01_Money-tree.jpg",
+      "categories": [
+        "News & Analysis"
+      ]
+    },
+    {
+      "title": "Japan’s $77bn university endowment alts head departs",
+      "url": "https://www.privateequityinternational.com/japans-77bn-university-endowment-alts-head-departs/",
+      "date": "December 11, 2026",
+      "readTime": "2 min read",
+      "description": "Tadasu Matsuo is leaving Japan Science and Technology Agency this month following the conclusion of his five-year tenure, per a memo seen by PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2023/07/Tadasu-Matsuo-JST-PDI-Tokyo-2023.png",
+      "categories": [
+        "Exclusive"
+      ]
+    },
+    {
+      "title": "Side Letter: GP stakes no longer rare",
+      "url": "https://www.privateequityinternational.com/side-letter-whats-at-stake-when-it-comes-to-gp-stakes/",
+      "date": "December 11, 2026",
+      "readTime": "3 min read",
+      "description": "A confluence of events is leading to a boom in minority-staking activity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1012x434_gettyimages-2267959804.jpg",
       "categories": [
         "News & Analysis"
       ]
@@ -198,28 +220,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1100x619_nino-tronchetti-provera-3-hq-1.jpg",
       "categories": [
         "News & Analysis"
-      ]
-    },
-    {
-      "title": "Investor group launches guidance on responsible defense investment",
-      "url": "https://www.privateequityinternational.com/investor-group-launches-guidance-on-responsible-defense-investment/",
-      "date": "December 3, 2026",
-      "readTime": "3 min read",
-      "description": "GRID guidance, launched by a group led by the UK's Church Commissioners, will help investors set defense expectations and engage managers and companies on the topic.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2025/09/GettyImages-98164604.jpg",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "424 Capital bucks fundraising headwinds with quick $410m close",
-      "url": "https://www.privateequityinternational.com/424-capital-bucks-fundraising-headwinds-with-quick-410m-close/",
-      "date": "December 3, 2026",
-      "readTime": "2 min read",
-      "description": "Including the GP commitment, Fund III is about 78% larger than its predecessor.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2298135339.jpg",
-      "categories": [
-        "Fundraising"
       ]
     }
   ]
