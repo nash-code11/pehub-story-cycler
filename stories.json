@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:28:03+00:00",
+  "updated": "2026-12-16T15:33:02+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -12,6 +12,28 @@
       "categories": [
         "Exclusive",
         "Consumer goods"
+      ]
+    },
+    {
+      "title": "Side Letter: Benchpressed",
+      "url": "https://www.privateequityinternational.com/side-letter-benchpressed/",
+      "date": "December 16, 2026",
+      "readTime": "3 min read",
+      "description": "Scrutiny of private equity benchmarks shows little sign of abating in 2027; why water investments are whetting LP appetites.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_PEI_GettyImages-1492655405-1.jpg",
+      "categories": [
+        "Performance"
+      ]
+    },
+    {
+      "title": "Mill Point spin-out Third Harbor seeks $550m for debut fund",
+      "url": "https://www.privateequityinternational.com/mill-point-spin-out-third-harbor-seeks-550m-for-debut-fund/",
+      "date": "December 16, 2026",
+      "readTime": "2 min read",
+      "description": "The lower-mid-market firm's fundraise comes as emerging managers increasingly specialize across fewer sectors rather than operate as generalists.",
+      "thumbnail": null,
+      "categories": [
+        "News & Analysis"
       ]
     },
     {
@@ -199,28 +221,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/PEI_OBX_Gaillard_Godron.jpg",
       "categories": [
         "Deals"
-      ]
-    },
-    {
-      "title": "Florida shies away from proposed PE hike amid liquidity concerns",
-      "url": "https://www.privateequityinternational.com/florida-shies-away-from-proposed-pe-hike-amid-liquidity-concerns/",
-      "date": "December 9, 2026",
-      "readTime": "3 min read",
-      "description": "The state pension rejected a preliminary proposal from its investment consultant to almost double its private equity allocation.",
-      "thumbnail": null,
-      "categories": [
-        "Investors"
-      ]
-    },
-    {
-      "title": "Side Letter: In good faith",
-      "url": "https://www.privateequityinternational.com/side-letter-in-good-faith/",
-      "date": "December 8, 2026",
-      "readTime": "3 min read",
-      "description": "Regulators are focusing on investor harm, but managers can still get As for effort; why Europe is becoming more buyer friendly.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_image-23.jpg",
-      "categories": [
-        "Regulation"
       ]
     }
   ]
