@@ -1,17 +1,38 @@
 {
-  "updated": "2026-12-17T09:02:26+00:00",
+  "updated": "2026-12-17T15:55:52+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
-      "url": "https://www.privateequityinternational.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
-      "date": "December 15, 2026",
-      "readTime": "4 min read",
-      "description": "PE tech titan buys a stake in global sports platform Fanatics in a deal that resembles a continuation vehicle.",
+      "title": "LPs look for another edge with AI",
+      "url": "https://www.privateequityinternational.com/lps-look-for-another-edge-with-ai/",
+      "date": "December 17, 2026",
+      "readTime": "3 min read",
+      "description": "Alaska Permanent Fund and Maine Public Employees’ Retirement System have discussed how both their private markets portfolios and internal operations can benefit from artificial intelligence.",
       "thumbnail": null,
       "categories": [
-        "Exclusive",
-        "Consumer goods"
+        "Investors"
+      ]
+    },
+    {
+      "title": "Side Letter: Delayed gratification",
+      "url": "https://www.privateequityinternational.com/side-letter-delayed-gratification/",
+      "date": "December 17, 2026",
+      "readTime": "3 min read",
+      "description": "Disagreements over valuations are prompting some buyers to defer payments in LP-led secondaries.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_gettyimages-1364227173.jpg",
+      "categories": [
+        "Deals"
+      ]
+    },
+    {
+      "title": "LA Water and Power cuts PE allocation amid downturn fears",
+      "url": "https://www.privateequityinternational.com/la-water-and-power-cuts-pe-allocation-amid-downturn-fears/",
+      "date": "December 17, 2026",
+      "readTime": "3 min read",
+      "description": "The $22bn pension is raising its semi-liquid exposure while reducing risk.",
+      "thumbnail": null,
+      "categories": [
+        "Investors"
       ]
     },
     {
@@ -34,6 +55,18 @@
       "thumbnail": null,
       "categories": [
         "News & Analysis"
+      ]
+    },
+    {
+      "title": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
+      "url": "https://www.privateequityinternational.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
+      "date": "December 15, 2026",
+      "readTime": "4 min read",
+      "description": "PE tech titan buys a stake in global sports platform Fanatics in a deal that resembles a continuation vehicle.",
+      "thumbnail": null,
+      "categories": [
+        "Exclusive",
+        "Consumer goods"
       ]
     },
     {
@@ -188,39 +221,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/T5_01_Money-tree.jpg",
       "categories": [
         "News & Analysis"
-      ]
-    },
-    {
-      "title": "Meet the LP: Cercano Management",
-      "url": "https://www.privateequityinternational.com/meet-the-lp-cercano-management/",
-      "date": "December 10, 2026",
-      "readTime": "3 min read",
-      "description": "The family office once tied to a Microsoft co-founder expects to stay rooted in smaller private equity funds, co-chief investment officer Trish Halper tells PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/Trish-Halper-co-CIO-at-multi-family-office-Cercano-Management.jpg",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "Side Letter: Love's Labor's cost",
-      "url": "https://www.privateequityinternational.com/side-letter-loves-labors-cost/",
-      "date": "December 9, 2026",
-      "readTime": "2 min read",
-      "description": "Why private equity can finally be true to itself when making new friends.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2217434058-1.jpg",
-      "categories": [
-        "Regulation"
-      ]
-    },
-    {
-      "title": "Armen to help Argos more than double AUM with GP stake",
-      "url": "https://www.privateequityinternational.com/armen-to-help-argos-more-than-double-aum-with-gp-stake/",
-      "date": "December 9, 2026",
-      "readTime": "4 min read",
-      "description": "The French GP stakes investor aims to help Argos reach €5bn-€7bn in AUM within six years through new strategies and acquisitions, Armen's Dominique Gaillard and Argos's Louis Godron tell PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/PEI_OBX_Gaillard_Godron.jpg",
-      "categories": [
-        "Deals"
       ]
     }
   ]
