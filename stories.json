@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:10:37+00:00",
+  "updated": "2026-12-17T23:43:46+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -11,6 +11,17 @@
       "thumbnail": null,
       "categories": [
         "Investors"
+      ]
+    },
+    {
+      "title": "Fundraising turns a corner in 2026, buoyed by mega-funds: Story of the Year",
+      "url": "https://www.privateequityinternational.com/fundraising-turns-a-corner-in-2026-buoyed-by-mega-funds-story-of-the-year/",
+      "date": "December 17, 2026",
+      "readTime": "3 min read",
+      "description": "While large-cap firms were setting fundraising records, some smaller managers were also posting milestones of their own, closing funds at speed.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/04/fundraising.jpg",
+      "categories": [
+        "Fundraising"
       ]
     },
     {
@@ -210,17 +221,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/04/fundraising.jpg",
       "categories": [
         "Fundraising"
-      ]
-    },
-    {
-      "title": "Two big LPs, two different routes upmarket",
-      "url": "https://www.privateequityinternational.com/two-big-lps-two-different-routes-upmarket/",
-      "date": "December 10, 2026",
-      "readTime": "6 min read",
-      "description": "BCI is consolidating into fewer, multi-sector relationships, while Morgan Stanley is targeting established mid-sized managers. Both are deliberate bets on where alignment and returns will hold up.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/T5_01_Money-tree.jpg",
-      "categories": [
-        "News & Analysis"
       ]
     }
   ]
