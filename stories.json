@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:43:46+00:00",
+  "updated": "2026-12-18T03:02:53+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -11,6 +11,17 @@
       "thumbnail": null,
       "categories": [
         "Investors"
+      ]
+    },
+    {
+      "title": "Side Letter: Market surprises",
+      "url": "https://www.privateequityinternational.com/side-letter-market-surprises/",
+      "date": "December 18, 2026",
+      "readTime": "4 min read",
+      "description": "It’s been a year of disruption and uncertainty. Here are six themes that caught our attention in 2026.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1012x434_gettyimages-1437159935.jpg",
+      "categories": [
+        "News & Analysis"
       ]
     },
     {
@@ -210,17 +221,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-2298135339.jpg",
       "categories": [
         "Deals"
-      ]
-    },
-    {
-      "title": "Record-low fees, LP leverage, carry and extensions: 4 fundraising themes from 2026",
-      "url": "https://www.privateequityinternational.com/record-low-fees-lp-leverage-carry-and-extensions-4-fundraising-themes-from-2026/",
-      "date": "December 10, 2026",
-      "readTime": "6 min read",
-      "description": "Legal experts from five top law firms share what they're seeing in fund documentation amid a prolonged fundraising squeeze.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/04/fundraising.jpg",
-      "categories": [
-        "Fundraising"
       ]
     }
   ]
