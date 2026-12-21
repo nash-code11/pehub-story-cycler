@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:44:42+00:00",
+  "updated": "2026-12-21T08:01:46+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -11,6 +11,29 @@
       "thumbnail": null,
       "categories": [
         "Investors"
+      ]
+    },
+    {
+      "title": "Leonard Green heads for $17bn close as fundraising divide widens",
+      "url": "https://www.privateequityinternational.com/leonard-green-heads-for-17bn-close-as-fundraising-divide-widens/",
+      "date": "December 21, 2026",
+      "readTime": "2 min read",
+      "description": "The fundraising success illustrates the divide between established private equity franchises that continue to attract significant LP commitments and managers struggling to raise capital in an increasingly selective market.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/04/fundraising.jpg",
+      "categories": [
+        "Exclusive",
+        "Fundraising"
+      ]
+    },
+    {
+      "title": "Side Letter: Software, hard truths",
+      "url": "https://www.privateequityinternational.com/side-letter-software-hard-truths/",
+      "date": "December 21, 2026",
+      "readTime": "2 min read",
+      "description": "Private equity's software reckoning may have barely begun.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_gettyimages-2153739527.jpg",
+      "categories": [
+        "Managers"
       ]
     },
     {
@@ -197,28 +220,6 @@
       "readTime": "3 min read",
       "description": "A confluence of events is leading to a boom in minority-staking activity.",
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1012x434_gettyimages-2267959804.jpg",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "US Department of Labor sharpens language in 401(k) plan final rule",
-      "url": "https://www.privateequityinternational.com/us-department-of-labor-sharpens-language-in-401k-plan-final-rule/",
-      "date": "December 10, 2026",
-      "readTime": "5 min read",
-      "description": "The department’s final rule provides a safe harbor for plan sponsors to include private assets, addressing the sponsors’ liability risk.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2019/08/GettyImages-530478727.jpg",
-      "categories": [
-        "News & Analysis"
-      ]
-    },
-    {
-      "title": "IRR dispersion widens in more recent PE vintages",
-      "url": "https://www.privateequityinternational.com/irr-dispersion-widens-in-more-recent-pe-vintages/",
-      "date": "December 10, 2026",
-      "readTime": "2 min read",
-      "description": "The market's latest vintages show returns diverging sharply by region, according to an analysis of PEI Group data.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/Data-snapshot-IRR-dispersion-by-Metrics-Infogram-12-10-2026_02_17_PM.png",
       "categories": [
         "News & Analysis"
       ]
