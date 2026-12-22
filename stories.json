@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:53:12+00:00",
+  "updated": "2026-12-22T07:09:15+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -11,6 +11,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2024/12/GettyImages-473339608.jpg",
       "categories": [
         "Managers"
+      ]
+    },
+    {
+      "title": "Side Letter: Armed, dangerous?",
+      "url": "https://www.privateequityinternational.com/side-letter-defence-riffing-on-soty/",
+      "date": "December 22, 2026",
+      "readTime": "2 min read",
+      "description": "PE is mobilizing around defense, though navigating the sector's unique risks could prove a battle in itself.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_gettyimages-2200119562.jpg",
+      "categories": [
+        "Investors"
       ]
     },
     {
@@ -209,17 +220,6 @@
       "readTime": "3 min read",
       "description": "One pension fund increased its target range to the asset class by as much as 20 percentage points.",
       "thumbnail": null,
-      "categories": [
-        "Investors"
-      ]
-    },
-    {
-      "title": "What do LPs want from private equity in 2027?",
-      "url": "https://www.privateequityinternational.com/what-do-lps-want-from-private-equity-in-2027/",
-      "date": "December 11, 2026",
-      "readTime": "1 min read",
-      "description": "Watch the recording of PEI Private Equity’s webcast covering some of the key findings from the Investor Perspectives Survey 2027, which tracks LP sentiment toward the asset class.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/PDI-Perspectives-8-Due-Diligence-T5.jpg",
       "categories": [
         "Investors"
       ]
