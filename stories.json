@@ -1,16 +1,27 @@
 {
-  "updated": "2026-12-21T18:01:20+00:00",
+  "updated": "2026-12-22T00:53:12+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
-      "title": "LPs look for another edge with AI",
-      "url": "https://www.privateequityinternational.com/lps-look-for-another-edge-with-ai/",
-      "date": "December 17, 2026",
+      "title": "Defense investment marches on: Story of the Year",
+      "url": "https://www.privateequityinternational.com/defense-investment-marches-on-story-of-the-year/",
+      "date": "December 22, 2026",
       "readTime": "3 min read",
-      "description": "Alaska Permanent Fund and Maine Public Employees’ Retirement System have discussed how both their private markets portfolios and internal operations can benefit from artificial intelligence.",
-      "thumbnail": null,
+      "description": "2026 has seen defense-focused funds proliferate and deal volume in the sector hit another record high, though investors increasingly recognise the challenges in this area.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2024/12/GettyImages-473339608.jpg",
       "categories": [
-        "Investors"
+        "Managers"
+      ]
+    },
+    {
+      "title": "Asia's Quadria almost doubles annual realizations",
+      "url": "https://www.privateequityinternational.com/asias-quadria-almost-doubles-annual-realizations/",
+      "date": "December 22, 2026",
+      "readTime": "3 min read",
+      "description": "The healthcare firm has had particular success via IPOs in India, co-founder and managing partner Amit Varma tells PEI Private Equity.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1000x563_pei-obx-headshot-image-template.jpg",
+      "categories": [
+        "Managers"
       ]
     },
     {
@@ -78,6 +89,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_gettyimages-1364227173.jpg",
       "categories": [
         "Deals"
+      ]
+    },
+    {
+      "title": "LPs look for another edge with AI",
+      "url": "https://www.privateequityinternational.com/lps-look-for-another-edge-with-ai/",
+      "date": "December 17, 2026",
+      "readTime": "3 min read",
+      "description": "Alaska Permanent Fund and Maine Public Employees’ Retirement System have discussed how both their private markets portfolios and internal operations can benefit from artificial intelligence.",
+      "thumbnail": null,
+      "categories": [
+        "Investors"
       ]
     },
     {
@@ -200,28 +222,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/PDI-Perspectives-8-Due-Diligence-T5.jpg",
       "categories": [
         "Investors"
-      ]
-    },
-    {
-      "title": "Japan’s $77bn university endowment alts head departs",
-      "url": "https://www.privateequityinternational.com/japans-77bn-university-endowment-alts-head-departs/",
-      "date": "December 11, 2026",
-      "readTime": "2 min read",
-      "description": "Tadasu Matsuo is leaving Japan Science and Technology Agency this month following the conclusion of his five-year tenure, per a memo seen by PEI Private Equity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2023/07/Tadasu-Matsuo-JST-PDI-Tokyo-2023.png",
-      "categories": [
-        "Exclusive"
-      ]
-    },
-    {
-      "title": "Side Letter: GP stakes no longer rare",
-      "url": "https://www.privateequityinternational.com/side-letter-whats-at-stake-when-it-comes-to-gp-stakes/",
-      "date": "December 11, 2026",
-      "readTime": "3 min read",
-      "description": "A confluence of events is leading to a boom in minority-staking activity.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/1012x434_gettyimages-2267959804.jpg",
-      "categories": [
-        "News & Analysis"
       ]
     }
   ]
