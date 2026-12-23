@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:52:19+00:00",
+  "updated": "2026-12-23T06:43:47+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -11,6 +11,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2024/12/GettyImages-473339608.jpg",
       "categories": [
         "Managers"
+      ]
+    },
+    {
+      "title": "Side Letter: CV orange flags",
+      "url": "https://www.privateequityinternational.com/side-letter-cv-orange-flags/",
+      "date": "December 23, 2026",
+      "readTime": "1 min read",
+      "description": "Best practices around continuation funds have evolved over the past year, yet LPs still hold fundamental concerns.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_gettyimages-2297024758-612x612-1.jpg",
+      "categories": [
+        "Investors"
       ]
     },
     {
@@ -211,17 +222,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/11/ESG-sustainbility-e1796033233276.jpg",
       "categories": [
         "News & Analysis"
-      ]
-    },
-    {
-      "title": "Side Letter: Battle tested",
-      "url": "https://www.privateequityinternational.com/side-letter-battle-tested/",
-      "date": "December 14, 2026",
-      "readTime": "3 min read",
-      "description": "Manager selection will be critical for LPs taking aim at defense.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-1347568315-1.jpg",
-      "categories": [
-        "Investment Allocations"
       ]
     }
   ]
