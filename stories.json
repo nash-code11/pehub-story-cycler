@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:54:54+00:00",
+  "updated": "2026-12-23T00:52:19+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -11,6 +11,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2024/12/GettyImages-473339608.jpg",
       "categories": [
         "Managers"
+      ]
+    },
+    {
+      "title": "LPs weigh the appeal and pitfalls of CVs: Story of the Year",
+      "url": "https://www.privateequityinternational.com/lps-weigh-the-appeal-and-pitfalls-of-cvs-story-of-the-year/",
+      "date": "December 23, 2026",
+      "readTime": "3 min read",
+      "description": "Institutional investors continue to question alignment and how sponsors use CVs, even as their appetite for investing in these vehicles grows.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/07/Scales.Fingers.BW_.Valuations.GettyImages-1461850756.jpg",
+      "categories": [
+        "Investors"
       ]
     },
     {
@@ -211,17 +222,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/550x300_gettyimages-1347568315-1.jpg",
       "categories": [
         "Investment Allocations"
-      ]
-    },
-    {
-      "title": "Which North American LPs are seeking more PE exposure?",
-      "url": "https://www.privateequityinternational.com/which-north-american-lps-are-seeking-more-pe-exposure/",
-      "date": "December 14, 2026",
-      "readTime": "3 min read",
-      "description": "One pension fund increased its target range to the asset class by as much as 20 percentage points.",
-      "thumbnail": null,
-      "categories": [
-        "Investors"
       ]
     }
   ]
