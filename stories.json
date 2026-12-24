@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:33:28+00:00",
+  "updated": "2026-12-24T06:53:22+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
     {
@@ -11,6 +11,17 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2024/12/GettyImages-473339608.jpg",
       "categories": [
         "Managers"
+      ]
+    },
+    {
+      "title": "Side Letter: Harder, better, slower, stronger",
+      "url": "https://www.privateequityinternational.com/side-letter-harder-better-slower-stronger/",
+      "date": "December 24, 2026",
+      "readTime": "2 min read",
+      "description": "The biggest crisis evergreens have faced to date may ultimately leave them better equipped to withstand the next one.",
+      "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_gettyimages-967138302.jpg",
+      "categories": [
+        "Private Wealth"
       ]
     },
     {
@@ -211,17 +222,6 @@
       "thumbnail": "https://media.privateequityinternational.com/uploads/2026/12/664x373_gettyimages-2156345695.jpg",
       "categories": [
         "People"
-      ]
-    },
-    {
-      "title": "Asia’s Affinity expected to deliver record year of exits",
-      "url": "https://www.privateequityinternational.com/asias-affinity-expected-to-deliver-record-year-of-exits/",
-      "date": "December 15, 2026",
-      "readTime": "2 min read",
-      "description": "This year’s realizations included five full exits and one partial exit across two funds, PEI Private Equity understands.",
-      "thumbnail": "https://media.privateequityinternational.com/uploads/2017/12/Seoul-South_Korea-1200.jpeg",
-      "categories": [
-        "Exits"
       ]
     }
   ]
