@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-29T19:21:05+00:00",
+  "updated": "2026-12-30T00:52:25+00:00",
   "source": "https://www.privateequityinternational.com/private-equity/news-analysis/",
   "stories": [
+    {
+      "title": "In 2026, DPI was (almost) everything: Story of the Year",
+      "url": "https://www.privateequityinternational.com/in-2026-dpi-was-almost-everything-story-of-the-year/",
+      "date": "December 30, 2026",
+      "readTime": "3 min read",
+      "description": "At a time of prolonged liquidity challenges, LPs are leaning on GPs to return capital, making this a necessary pre-requisite to their providing fund commitments.",
+      "thumbnail": null,
+      "categories": [
+        "Fundraising"
+      ]
+    },
     {
       "title": "Secondaries fuels private markets consolidation: Story of the Year",
       "url": "https://www.privateequityinternational.com/secondaries-fuels-private-markets-consolidation-story-of-the-year/",
@@ -210,18 +221,6 @@
       "thumbnail": null,
       "categories": [
         "News & Analysis"
-      ]
-    },
-    {
-      "title": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
-      "url": "https://www.privateequityinternational.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
-      "date": "December 15, 2026",
-      "readTime": "4 min read",
-      "description": "PE tech titan buys a stake in global sports platform Fanatics in a deal that resembles a continuation vehicle.",
-      "thumbnail": null,
-      "categories": [
-        "Exclusive",
-        "Consumer goods"
       ]
     }
   ]
